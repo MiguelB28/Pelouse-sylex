@@ -25,6 +25,13 @@
     .price { font-size: 1.25rem; font-weight: 800; margin-bottom: 8px; color: #e2e8f0; }
     .card ul { list-style: none; font-size: 0.85rem; color: #cbd5e1; }
     .card ul li { margin-bottom: 5px; }
+    .ba-card { background: #0d1f18; border: 1px solid #143326; border-radius: 14px; padding: 14px; }
+    .ba-visual { position: relative; height: 170px; border-radius: 10px; overflow: hidden; margin-bottom: 10px; border: 1px solid #1f4d3a; }
+    .ba-after { position: absolute; inset: 0; background: linear-gradient(135deg, #065f46, #10b981); display: flex; align-items: center; justify-content: flex-end; padding: 14px; font-weight: 800; font-size: 0.9rem; color: #ecfdf5; }
+    .ba-before { position: absolute; inset: 0; width: 50%; background: linear-gradient(135deg, #3f3f46, #71717a); display: flex; align-items: center; justify-content: flex-start; padding: 14px; font-weight: 800; font-size: 0.9rem; color: #f4f4f5; border-right: 3px solid #ffffff; overflow: hidden; white-space: nowrap; }
+    .ba-snow-after { background: linear-gradient(135deg, #0369a1, #38bdf8); }
+    .ba-snow-before { background: linear-gradient(135deg, #cbd5e1, #94a3b8); color: #0f172a; }
+    .ba-slider { width: 100%; accent-color: #10b981; cursor: pointer; }
     .calc-box { background: #0d1f18; border: 1px solid #10b981; border-radius: 16px; padding: 20px; }
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 0.85rem; color: #94a3b8; margin-bottom: 6px; font-weight: 600; }
@@ -48,7 +55,7 @@
     <p data-fr="Pelouse Sylex prend soin de votre propriété à Victoriaville : tonte de pelouse, nettoyage printanier et déneigement résidentiel rapide et fiable." data-en="Pelouse Sylex takes care of your property in Victoriaville: lawn mowing, spring cleanup, and fast, reliable residential snow removal.">Pelouse Sylex prend soin de votre propriété à Victoriaville : tonte de pelouse, nettoyage printanier et déneigement résidentiel rapide et fiable.</p>
     <div class="cta-row">
       <a href="#soumission" class="btn-primary" data-fr="Soumission rapide →" data-en="Instant Estimate →">Soumission rapide →</a>
-      <a href="tel:8195550199" class="btn-secondary">📞 (819) 555-0199</a>
+      <a href="tel:8193520428" class="btn-secondary">📞 (819) 555-0199</a>
     </div>
   </section>
 
@@ -57,16 +64,16 @@
     <div class="grid">
       <div class="card">
         <h3 data-fr="🌱 Tonte & Entretien" data-en="🌱 Lawn Care">🌱 Tonte & Entretien</h3>
-        <div class="price" data-fr="À la visite ou saison" data-en="Per visit or season">À la visite ou saison</div>
+        <div class="price" data-fr="À partir de 45 $ / visite" data-en="From $45 / visit">À partir de 45 $ / visite</div>
         <ul>
           <li data-fr="✓ Tonte régulière et coupe-bordure" data-en="✓ Regular mowing & trimming">✓ Tonte régulière et coupe-bordure</li>
           <li data-fr="✓ Soufflage des allées et trottoirs" data-en="✓ Walkway & driveway blowing">✓ Soufflage des allées et trottoirs</li>
-          <li data-fr="✓ Ouverture & fermeture de terrain" data-en="✓ Spring & fall yard cleanup">✓ Ouverture & fermeture de terrain</li>
+          <li data-fr="✓ Forfait saisonnier disponible" data-en="✓ Seasonal packages available">✓ Forfait saisonnier disponible</li>
         </ul>
       </div>
       <div class="card">
         <h3 data-fr="❄️ Déneigement Résidentiel" data-en="❄️ Snow Removal">❄️ Déneigement Résidentiel</h3>
-        <div class="price" data-fr="Contrat Hiver Complet" data-en="Full Winter Contract">Contrat Hiver Complet</div>
+        <div class="price" data-fr="À partir de 495 $ / hiver" data-en="From $495 / winter">À partir de 495 $ / hiver</div>
         <ul>
           <li data-fr="✓ Passage rapide dès 5 cm de neige" data-en="✓ Fast clearing starting at 5 cm">✓ Passage rapide dès 5 cm de neige</li>
           <li data-fr="✓ Pelleterie escaliers et trottoirs (option)" data-en="✓ Walkway & steps shoveling (option)">✓ Pelleterie escaliers et trottoirs (option)</li>
@@ -75,12 +82,32 @@
       </div>
       <div class="card">
         <h3 data-fr="🍂 Grand Ménage Saisonnier" data-en="🍂 Seasonal Cleanup">🍂 Grand Ménage Saisonnier</h3>
-        <div class="price" data-fr="Printemps & Automne" data-en="Spring & Fall">Printemps & Automne</div>
+        <div class="price" data-fr="À partir de 140 $" data-en="From $140">À partir de 140 $</div>
         <ul>
           <li data-fr="✓ Déchaumage et ramassage de feuilles" data-en="✓ Dethatching & leaf removal">✓ Déchaumage et ramassage de feuilles</li>
           <li data-fr="✓ Taille de haies et arbustes" data-en="✓ Hedge & shrub trimming">✓ Taille de haies et arbustes</li>
-          <li data-fr="✓ Épandage d'engrais et semences" data-en="✓ Fertilizer & overseeding">✓ Épandage d'engrais et semences</li>
+          <li data-fr="✓ Ouverture & fermeture de terrain" data-en="✓ Spring & fall yard cleanup">✓ Ouverture & fermeture de terrain</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 data-fr="📸 Résultats Avant / Après (Glissez le curseur)" data-en="📸 Before & After Results (Drag Slider)">📸 Résultats Avant / Après (Glissez le curseur)</h2>
+    <div class="grid">
+      <div class="ba-card">
+        <div class="ba-visual">
+          <div class="ba-after" data-fr="APRÈS • Pelouse taillée" data-en="AFTER • Freshly cut">APRÈS • Pelouse taillée</div>
+          <div class="ba-before" id="baLawn" data-fr="AVANT • Gazon long" data-en="BEFORE • Overgrown">AVANT • Gazon long</div>
+        </div>
+        <input type="range" min="5" max="95" value="50" class="ba-slider" oninput="document.getElementById('baLawn').style.width = this.value + '%'" />
+      </div>
+      <div class="ba-card">
+        <div class="ba-visual">
+          <div class="ba-after ba-snow-after" data-fr="APRÈS • Entrée dégagée" data-en="AFTER • Clear driveway">APRÈS • Entrée dégagée</div>
+          <div class="ba-before ba-snow-before" id="baSnow" data-fr="AVANT • 25 cm de neige" data-en="BEFORE • 25 cm snow">AVANT • 25 cm de neige</div>
+        </div>
+        <input type="range" min="5" max="95" value="50" class="ba-slider" oninput="document.getElementById('baSnow').style.width = this.value + '%'" />
       </div>
     </div>
   </section>
@@ -137,7 +164,7 @@
 
   <script>
     let lang = 'fr';
-    const phoneNum = '8195550199'; // Remplacer par le vrai numéro de Pelouse Sylex
+    const phoneNum = '8193520428'; // <-- Remplacer par le vrai numéro de Pelouse Sylex
 
     function calcTotal() {
       const base = parseInt(document.getElementById('serviceSelect').value, 10);
