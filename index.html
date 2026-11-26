@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelouse Sylex | Entretien de Gazon & Déneigement à Victoriaville</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #07110d; color: #f8fafc; line-height: 1.5; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; background: rgba(7, 17, 13, 0.95); position: sticky; top: 0; border-bottom: 1px solid #143326; z-index: 10; }
+    .logo { font-weight: 800; font-size: 1.15rem; color: #34d399; letter-spacing: 0.5px; }
+    .lang-btn { background: #143326; color: #e2e8f0; border: 1px solid #1f4d3a; padding: 6px 12px; border-radius: 8px; font-weight: 700; font-size: 0.8rem; cursor: pointer; }
+    .hero { padding: 44px 20px 32px; text-align: center; max-width: 720px; margin: 0 auto; }
+    .pill { display: inline-block; background: rgba(52, 211, 153, 0.15); color: #34d399; padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; margin-bottom: 12px; }
+    h1 { font-size: 2rem; font-weight: 800; line-height: 1.2; margin-bottom: 12px; }
+    .hero p { color: #94a3b8; font-size: 1rem; margin-bottom: 22px; }
+    .cta-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary { background: #10b981; color: #052e16; text-decoration: none; padding: 13px 22px; border-radius: 10px; font-weight: 800; font-size: 0.95rem; border: none; cursor: pointer; }
+    .btn-secondary { background: #143326; color: #f8fafc; text-decoration: none; padding: 13px 22px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; border: 1px solid #1f4d3a; }
+    .section { max-width: 760px; margin: 0 auto; padding: 24px 20px; }
+    .section h2 { font-size: 1.35rem; margin-bottom: 14px; color: #f8fafc; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .card { background: #0d1f18; border: 1px solid #143326; border-radius: 14px; padding: 16px; }
+    .card h3 { font-size: 1.05rem; color: #34d399; margin-bottom: 6px; }
+    .price { font-size: 1.25rem; font-weight: 800; margin-bottom: 8px; color: #e2e8f0; }
+    .card ul { list-style: none; font-size: 0.85rem; color: #cbd5e1; }
+    .card ul li { margin-bottom: 5px; }
+    .calc-box { background: #0d1f18; border: 1px solid #10b981; border-radius: 16px; padding: 20px; }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 0.85rem; color: #94a3b8; margin-bottom: 6px; font-weight: 600; }
+    select, input[type="text"] { width: 100%; background: #07110d; color: #f8fafc; border: 1px solid #1f4d3a; padding: 11px; border-radius: 10px; font-size: 0.95rem; }
+    .check-row { display: flex; align-items: center; gap: 10px; background: #07110d; padding: 10px 12px; border-radius: 10px; border: 1px solid #143326; margin-bottom: 8px; font-size: 0.9rem; cursor: pointer; }
+    .total-bar { display: flex; justify-content: space-between; align-items: center; background: #07110d; padding: 14px 16px; border-radius: 12px; margin: 16px 0; border: 1px solid #1f4d3a; }
+    .total-price { font-size: 1.6rem; font-weight: 800; color: #34d399; }
+    footer { text-align: center; padding: 28px 20px; color: #64748b; font-size: 0.8rem; border-top: 1px solid #143326; margin-top: 24px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">PELOUSE SYLEX</div>
+    <button type="button" class="lang-btn" id="langToggle">EN / FR</button>
+  </nav>
+
+  <section class="hero">
+    <span class="pill" data-fr="🌱❄️ Victoriaville & Environs • 4 Saisons" data-en="🌱❄️ Victoriaville & Area • 4 Seasons">🌱❄️ Victoriaville & Environs • 4 Saisons</span>
+    <h1 data-fr="Un terrain impeccable l'été, une entrée dégagée l'hiver." data-en="A spotless lawn in summer, a clear driveway in winter.">Un terrain impeccable l'été, une entrée dégagée l'hiver.</h1>
+    <p data-fr="Pelouse Sylex prend soin de votre propriété à Victoriaville : tonte de pelouse, nettoyage printanier et déneigement résidentiel rapide et fiable." data-en="Pelouse Sylex takes care of your property in Victoriaville: lawn mowing, spring cleanup, and fast, reliable residential snow removal.">Pelouse Sylex prend soin de votre propriété à Victoriaville : tonte de pelouse, nettoyage printanier et déneigement résidentiel rapide et fiable.</p>
+    <div class="cta-row">
+      <a href="#soumission" class="btn-primary" data-fr="Soumission rapide →" data-en="Instant Estimate →">Soumission rapide →</a>
+      <a href="tel:8195550199" class="btn-secondary">📞 (819) 555-0199</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 data-fr="Nos Services" data-en="Our Services">Nos Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3 data-fr="🌱 Tonte & Entretien" data-en="🌱 Lawn Care">🌱 Tonte & Entretien</h3>
+        <div class="price" data-fr="À la visite ou saison" data-en="Per visit or season">À la visite ou saison</div>
+        <ul>
+          <li data-fr="✓ Tonte régulière et coupe-bordure" data-en="✓ Regular mowing & trimming">✓ Tonte régulière et coupe-bordure</li>
+          <li data-fr="✓ Soufflage des allées et trottoirs" data-en="✓ Walkway & driveway blowing">✓ Soufflage des allées et trottoirs</li>
+          <li data-fr="✓ Ouverture & fermeture de terrain" data-en="✓ Spring & fall yard cleanup">✓ Ouverture & fermeture de terrain</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-fr="❄️ Déneigement Résidentiel" data-en="❄️ Snow Removal">❄️ Déneigement Résidentiel</h3>
+        <div class="price" data-fr="Contrat Hiver Complet" data-en="Full Winter Contract">Contrat Hiver Complet</div>
+        <ul>
+          <li data-fr="✓ Passage rapide dès 5 cm de neige" data-en="✓ Fast clearing starting at 5 cm">✓ Passage rapide dès 5 cm de neige</li>
+          <li data-fr="✓ Pelleterie escaliers et trottoirs (option)" data-en="✓ Walkway & steps shoveling (option)">✓ Pelleterie escaliers et trottoirs (option)</li>
+          <li data-fr="✓ Balises installées avant l'hiver" data-en="✓ Driveway markers installed">✓ Balises installées avant l'hiver</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-fr="🍂 Grand Ménage Saisonnier" data-en="🍂 Seasonal Cleanup">🍂 Grand Ménage Saisonnier</h3>
+        <div class="price" data-fr="Printemps & Automne" data-en="Spring & Fall">Printemps & Automne</div>
+        <ul>
+          <li data-fr="✓ Déchaumage et ramassage de feuilles" data-en="✓ Dethatching & leaf removal">✓ Déchaumage et ramassage de feuilles</li>
+          <li data-fr="✓ Taille de haies et arbustes" data-en="✓ Hedge & shrub trimming">✓ Taille de haies et arbustes</li>
+          <li data-fr="✓ Épandage d'engrais et semences" data-en="✓ Fertilizer & overseeding">✓ Épandage d'engrais et semences</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="soumission">
+    <div class="calc-box">
+      <h2 data-fr="⚡ Demande de Soumission en 30 Secondes" data-en="⚡ 30-Second Quote Request">⚡ Demande de Soumission en 30 Secondes</h2>
+
+      <div class="form-group">
+        <label data-fr="1. Service recherché" data-en="1. Service Needed">1. Service recherché</label>
+        <select id="serviceSelect">
+          <option value="45" data-fr="Tonte de pelouse (à la visite — à partir de 45 $)" data-en="Lawn Mowing (per visit — from $45)">Tonte de pelouse (à la visite — à partir de 45 $)</option>
+          <option value="550" data-fr="Forfait Tonte Été Complet (à partir de 550 $)" data-en="Full Summer Lawn Season (from $550)">Forfait Tonte Été Complet (à partir de 550 $)</option>
+          <option value="495" selected data-fr="Déneigement Hiver Complet (à partir de 495 $)" data-en="Full Winter Snow Removal (from $495)">Déneigement Hiver Complet (à partir de 495 $)</option>
+          <option value="140" data-fr="Grand Ménage Printemps / Automne (à partir de 140 $)" data-en="Spring / Fall Yard Cleanup (from $140)">Grand Ménage Printemps / Automne (à partir de 140 $)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label data-fr="2. Grandeur du terrain / de l'entrée" data-en="2. Yard / Driveway Size">2. Grandeur du terrain / de l'entrée</label>
+        <select id="sizeSelect">
+          <option value="0" data-fr="Standard / Entrée simple (+0 $)" data-en="Standard / Single Driveway (+$0)">Standard / Entrée simple (+0 $)</option>
+          <option value="75" data-fr="Grand terrain / Entrée double (+75 $)" data-en="Large Yard / Double Driveway (+$75)">Grand terrain / Entrée double (+75 $)</option>
+          <option value="150" data-fr="Très grand terrain / Coin de rue (+150 $)" data-en="Extra Large / Corner Lot (+$150)">Très grand terrain / Coin de rue (+150 $)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label data-fr="3. Options supplémentaires" data-en="3. Extra Options">3. Options supplémentaires</label>
+        <label class="check-row"><input type="checkbox" class="addon" value="95" /> <span data-fr="Pelleterie trottoir & escaliers (hiver) (+95 $)" data-en="Walkway & steps shoveling (winter) (+$95)">Pelleterie trottoir & escaliers (hiver) (+95 $)</span></label>
+        <label class="check-row"><input type="checkbox" class="addon" value="80" /> <span data-fr="Taille de haies de cèdres (+80 $)" data-en="Cedar hedge trimming (+$80)">Taille de haies de cèdres (+80 $)</span></label>
+        <label class="check-row"><input type="checkbox" class="addon" value="60" /> <span data-fr="Ramassage de feuilles / branches (+60 $)" data-en="Leaf & branch cleanup (+$60)">Ramassage de feuilles / branches (+60 $)</span></label>
+      </div>
+
+      <div class="form-group">
+        <label data-fr="4. Votre nom & Rue à Victoriaville" data-en="4. Your Name & Street in Victoriaville">4. Votre nom & Rue à Victoriaville</label>
+        <div class="grid">
+          <input type="text" id="custName" placeholder="Votre nom / Your name" />
+          <input type="text" id="custAddr" placeholder="Ex: Rue Notre-Dame Est" />
+        </div>
+      </div>
+
+      <div class="total-bar">
+        <span data-fr="Estimation de départ :" data-en="Starting Estimate:">Estimation de départ :</span>
+        <span class="total-price" id="totalDisplay">495 $</span>
+      </div>
+
+      <button type="button" class="btn-primary" style="width:100%;" id="bookSmsBtn" data-fr="📲 Envoyer ma demande par Texto (SMS)" data-en="📲 Send Quote Request via Text (SMS)">📲 Envoyer ma demande par Texto (SMS)</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Pelouse Sylex • Entretien de pelouse & Déneigement • Victoriaville, QC</p>
+  </footer>
+
+  <script>
+    let lang = 'fr';
+    const phoneNum = '8195550199'; // Remplacer par le vrai numéro de Pelouse Sylex
+
+    function calcTotal() {
+      const base = parseInt(document.getElementById('serviceSelect').value, 10);
+      const size = parseInt(document.getElementById('sizeSelect').value, 10);
+      let addons = 0;
+      document.querySelectorAll('.addon:checked').forEach(cb => { addons += parseInt(cb.value, 10); });
+      const total = base + size + addons;
+      document.getElementById('totalDisplay').textContent = lang === 'fr' ? total + ' $' : '$' + total;
+      return total;
+    }
+
+    document.getElementById('serviceSelect').addEventListener('change', calcTotal);
+    document.getElementById('sizeSelect').addEventListener('change', calcTotal);
+    document.querySelectorAll('.addon').forEach(cb => cb.addEventListener('change', calcTotal));
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      lang = lang === 'fr' ? 'en' : 'fr';
+      document.querySelectorAll('[data-fr]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+      calcTotal();
+    });
+
+    document.getElementById('bookSmsBtn').addEventListener('click', () => {
+      const total = calcTotal();
+      const srvText = document.getElementById('serviceSelect').selectedOptions.item(0).textContent;
+      const sizeText = document.getElementById('sizeSelect').selectedOptions.item(0).textContent;
+      const nameVal = document.getElementById('custName').value || (lang === 'fr' ? 'Client' : 'Customer');
+      const addrVal = document.getElementById('custAddr').value || 'Victoriaville';
+
+      const msg = lang === 'fr'
+        ? 'Bonjour Pelouse Sylex! Soumission pour: ' + srvText + ' | Terrain: ' + sizeText + ' | Adresse: ' + addrVal + ' | Estimation: ' + total + '$ - ' + nameVal
+        : 'Hi Pelouse Sylex! Quote for: ' + srvText + ' | Lot: ' + sizeText + ' | Address: ' + addrVal + ' | Estimate: $' + total + ' - ' + nameVal;
+
+      window.location.href = 'sms:' + phoneNum + '?&body=' + encodeURIComponent(msg);
+    });
+
+    calcTotal();
+  </script>
+</body>
+</html>
